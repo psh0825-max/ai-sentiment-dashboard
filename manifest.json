@@ -1,0 +1,10 @@
+{
+  "name": "AI Sentiment Dashboard",
+  "short_name": "AI Sentiment Dashboard",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0a0a0f",
+  "theme_color": "#4f7cff",
+  "description": "AI 기반 감정 분석 대시보드",
+  "icons": []
+}
